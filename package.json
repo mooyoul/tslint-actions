@@ -44,7 +44,7 @@
     "@actions/github": "^1.1.0",
     "@octokit/rest": "^16.36.0",
     "common-tags": "^1.8.0",
-    "glob": "^7.1.4",
+    "glob": "^14.0.0",
     "tslint": "^5.20.0",
     "typescript": "^3.6.3"
   },
